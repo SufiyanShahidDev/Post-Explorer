@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>Post Explorer</h2>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search posts...">
+            <button onclick="searchPosts()">Search</button>
+        </div>
+    </nav>
+
+
+    <div class="container">
+
+        <!-- Left side bar -->
+        <div class="posts-section">
+            <h3>All Posts</h3>
+            <div id="postsList"></div>
+        </div>
+
+
+        <!-- Post Details -->
+        <div class="details-section">
+            <h3>Post Details</h3>
+            <div id="postDetails">
+                <p>Select any post to view details</p>
+            </div>
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
